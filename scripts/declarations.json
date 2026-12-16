@@ -1,0 +1,25 @@
+{
+  "name": "OrderedSubdivision",
+  "version": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "modules": [
+    "OrderedSubdivision",
+    "OrderedSubdivision.Chains",
+    "OrderedSubdivision.Faces",
+    "OrderedSubdivision.Homotopy",
+    "OrderedSubdivision.Mesh",
+    "OrderedSubdivision.Support"
+  ],
+  "core": [
+    "Ordered.diff_squared",
+    "Ordered.boundary_subdivision",
+    "Ordered.subdivision_homotopic",
+    "Ordered.diff_basis",
+    "nested_centers",
+    "simplex_mesh",
+    "subdivision_diameter",
+    "iterated_diameter",
+    "eventually_small"
+  ],
+  "mutate": "iterated_diameter"
+}

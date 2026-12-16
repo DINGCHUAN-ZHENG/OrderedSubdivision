@@ -1,0 +1,15 @@
+{
+  "OrderedSubdivision.lean": "ce596df93d86f8b0707c89e1b3701b53ea83199e17fd11d32c5ef3ae3fb8b649",
+  "OrderedSubdivision/Chains.lean": "ac5596845b22751c67ebe178ceceebee63bb017f8638bceaeec3d96bbfb116d2",
+  "OrderedSubdivision/Faces.lean": "dbad995fd0a6314301e67b922db0ae6e2a4e4efc3f5e5900476facc7293dbcb0",
+  "OrderedSubdivision/Homotopy.lean": "3ba35a701f699a51ba26e91d0ae70086aaa066e7828457b1f8f60a89f41408a7",
+  "OrderedSubdivision/Mesh.lean": "b4aafa95c092074e6e847afd98336f2d1f81c8f570785ac67c1a591844f79930",
+  "OrderedSubdivision/Support.lean": "a71eedcc60974bd7c291c221372b5147db50a3e820af38693e74c13d5e734ffc",
+  "README.md": "17248fd2be15661e3bf44dacd69a7d84dd6f9e97a8922c300356dce2c1729441",
+  "lake-manifest.json": "a0b5903ff0d24a459555efbbbc174779d2e7bc6528af8bae021299d2b45eb1ba",
+  "lakefile.toml": "2e2d9dd42d0042d8a1e3abf2b8ee1a6d193244cda2b202838f8daeb848860c1f",
+  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "scripts/Inspect.lean.in": "64172a2690581b6480e4745a87ce0458f5eea255c501c2aafabbc99cbdb4661c",
+  "scripts/audit.py": "bc56206954b19ec1a70effff5951676d3079d62eeb0cffd11ad8e2821a3cbdbb",
+  "scripts/declarations.json": "51832260f4d08bef8dd1cace77e5010ba991ec19789c1a23934891fffba343c7"
+}
